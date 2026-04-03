@@ -1,1 +1,1 @@
-print("Hello, Universe")
+print("Hello to the galaxy")
